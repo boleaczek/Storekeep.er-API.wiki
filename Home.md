@@ -29,6 +29,6 @@ Send POST request, containing product JSON:
 
 ### Modifying product
 Send POST request, containing product JSON, skip fields that you don't want to modify:
-`{`
-	`"desc":"Najlepszy jezyk."`
-`}`
+`{
+    "desc":"Najlepszy jezyk."
+}`
