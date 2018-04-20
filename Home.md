@@ -1,11 +1,11 @@
 Welcome to the Storekeep.er-API wiki!
 
 ## Product JSON:
-`{`
- `'id': 1,`
- `'name': ProductName,`
- `'desc': ProductDescription`
-`}`
+`{
+    "id": "1",
+    "name": "ProductName",
+    "desc": "ProductDescription"
+}`
 
 ## Endpoints:
 ### GET:
@@ -22,10 +22,10 @@ Welcome to the Storekeep.er-API wiki!
 ## Examples
 ### Adding new product
 Send POST request, containing product JSON:
-`{`
-	`"name":"Pasja C#",`
-	`"desc":"Najlepszy jezyk."`
-`}`
+`{
+	"name":"Pasja C#",
+	"desc":"Najlepszy jezyk."Q
+}`
 
 ### Modifying product
 Send POST request, containing product JSON, skip fields that you don't want to modify:
