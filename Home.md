@@ -19,5 +19,16 @@ Welcome to the Storekeep.er-API wiki!
 ### DELETE:
 * _/product/<id>_ - removes product with specified ID from database
 
+## Examples
+### Adding new product
+Send POST request, containing product JSON:
+`{`
+	`"name":"Pasja C#",`
+	`"desc":"Najlepszy jezyk."`
+`}`
 
-
+### Modifying product
+Send POST request, containing product JSON, skip fields that you don't want to modify:
+`{`
+	`"desc":"Najlepszy jezyk."`
+`}`
