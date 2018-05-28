@@ -10,4 +10,4 @@ JSON z nową kategorią:
 `GET` na /category
 
 ## Wyświetlanie produktów w danej kategorii:
-`GET` na /category/<id kategorii>
+`GET` na /category/_id kategorii_
