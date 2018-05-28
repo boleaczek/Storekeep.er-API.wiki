@@ -2,12 +2,12 @@
 `{ "name":"Pasja C#", "desc":"Najlepszy jezyk.", "category_id":"1"}`
 
 ## Dodawanie kategorii:
-[POST] /category
+`[POST]` /category
 JSON z nową kategorią:
 `{ "name":"fajna kategoria" }`
 
 ## Wyświetlanie wszystkich kategorii:
-[GET] /category
+`[GET]` /category
 
 ## Wyświetlanie produktów w danej kategorii:
-[GET] /category/<id kategorii>
+`[GET]` /category/<id kategorii>
