@@ -1,34 +1,57 @@
-Welcome to the Storekeep.er-API wiki!
+# Endpointy
+## Kategorie
 
-## Product JSON:
-`{
-    "id": "1",
-    "name": "ProductName",
-    "desc": "ProductDescription"
-}`
+* Wszystkie kategorie:
+`http://127.0.0.1:5000/category [GET]`
 
-## Endpoints:
-### GET:
-* _/all_ - Returns all products in json
-* _/product/<id>_ -Returns product with specified id.
+* Wszystkie produkty w kategorii o podanym id: 
+`http://127.0.0.1:5000/category/products/<id> [GET]`
 
-### POST:
-* _/product_ - adds product to database
-* _/product/update/<id>_ - updates product with specified id
+* Dodaj kategorie:
+`http://127.0.0.1:5000/category [POST]`
 
-### DELETE:
-* _/product/<id>_ - removes product with specified ID from database
+Przykładowy json:
+`{`
+	`"name":"Literatura programistyczna"`
+`}`
 
-## Examples
-### Adding new product
-Send POST request, containing product JSON:
-`{
-	"name":"Pasja C#",
-	"desc":"Najlepszy jezyk."Q
-}`
+* Modyfikuj kategorie o podanym id:
+`http://127.0.0.1:5000/category/update/<id> [POST]`
 
-### Modifying product
-Send POST request, containing product JSON, skip fields that you don't want to modify:
-`{
-    "desc":"Najlepszy jezyk."
-}`
+Przykładowy json:
+`{`
+	`"name":"Narzedzia do wbijania gwozdzi"`
+`}`
+
+* Usuń kategorię o podanym id:
+`http://127.0.0.1:5000/category/<id> [DELETE]`
+
+## Endpointy produktów:
+
+* Wszystkie produkty:
+`http://127.0.0.1:5000/all [GET]`
+
+* Produkt o podanym id:
+`http://127.0.0.1:5000/product/<id> [GET]`
+
+* Dodaj produkt:
+`http://127.0.0.1:5000/product [POST]`
+
+Przykładowy json:
+`{`
+  `"name":"Pasja C#",`
+  `"desc":"Najlepszy jezyk.",`
+  `"category":"3"`
+`}`
+
+* Usunięcie produktu o wybranym id:
+`http://127.0.0.1:5000/product/<id> [DELETE]`
+
+* Modyfikacja produktu o wybranmy id:
+`http://127.0.0.1:5000/product/update/<id> [POST]`
+
+Przykładowy JSON
+`{`
+	`"name":"Jerzy Grebosz Kolekcja",`
+	`"desc":"C++"`
+`}`
